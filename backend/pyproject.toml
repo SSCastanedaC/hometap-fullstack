@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "backend"
+version = "0.1.0"
+description = "Starter template for Hometap engineering exercise"
+authors = ["Greg Mundy <gmundy@hometap.com>"]
+readme = "README.md"
+packages = [{include = "backend"}]
+
+[tool.poetry.dependencies]
+python = "^3.11.11"
+django = "^5.1.5"
+python-dotenv = "^1.0.1"
+django-cors-headers = "^4.6.0"
+requests = "^2.32.5"
+tenacity = "^9.1.4"
+pydantic = "^2.12.5"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
